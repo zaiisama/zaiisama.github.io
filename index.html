@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio website showcasing projects, skills, and contact information.">
+  <title>My Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">My<span>Portfolio.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WORLD!</p>
+        <h1>I'm <span>mallesh</span>,<br> a Web Developer.</h1>
+        <p class="intro">I enjoy building clean, responsive, and user-friendly websites. Explore my skills and the
+          projects I've been working on.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="code-card">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <p><span class="code-purple">const</span> developer = {</p>
+          <p class="indent">name: <span class="code-green">'mallesh'</span>,</p>
+          <p class="indent">passion: <span class="code-green">'Building for web'</span>,</p>
+          <p class="indent">learning: <span class="code-green">'Every day'</span></p>
+          <p>};</p>
+          <p class="code-comment">// Let's create something great.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+        <p class="section-text">I'm an aspiring developer interested in technology and solving problems through code. I
+          like learning new tools, turning ideas into practical projects, and improving my work one step at a time.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2>My <span>Skills</span></h2>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>HTML5</h3>
+          <p>Building semantic page structure.</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">✦</div>
+          <h3>CSS3</h3>
+          <p>Responsive layouts and styling.</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Adding interactive experiences.</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">⌁</div>
+          <h3>Git & GitHub</h3>
+          <p>Tracking changes and sharing code.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3>To-Do Application</h3>
+            <p>A simple task manager concept for organizing daily activities.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3>Book Management API</h3>
+            <p>A practice project focused on managing book records through API endpoints.</p>
+            <div class="tags"><span>REST API</span><span>Backend</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03</div>
+            <h3>Responsive Website</h3>
+            <p>A responsive web page designed to work across desktop and mobile screens.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+          </article>
+        </div>
+        <p class="edit-note">Replace these sample projects with your own project names, descriptions, and repository
+          links.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+      <h2>Let's <span>Connect</span></h2>
+      <p class="section-text">I'm always interested in learning, collaborating, and exploring new opportunities.</p>
+      <a class="button primary" href="gmmallesh16@gmail.com">Send an Email</a>
+      <p class="edit-note">Update the email address in index.html before publishing.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> mallesh. Built with HTML, CSS & JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
